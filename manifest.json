@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Property Valuation Calculator",
+  "version": "1.0",
+  "description": "Calculate property valuation easily.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Property Valuation Calculator"
+  }
+}
